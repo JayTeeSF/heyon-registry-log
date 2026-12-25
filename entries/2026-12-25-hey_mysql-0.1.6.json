@@ -1,0 +1,16 @@
+{
+  "schema": "heyon-registry-log-v1",
+  "timestamp_utc": "2026-12-25T18:05:00Z",
+  "event": "package_release",
+  "package": "hey_mysql",
+  "version": "0.1.6",
+  "registry_sha256": "7ea9ef6c5f016e4d7d084c8ca4e2090b118d4524a900888863485f87c4435695",
+  "release": {
+    "release": "https://www.heyon.dev/packages/hey_mysql/0.1.6/hey_mysql-0.1.6.release.json",
+    "release_sha256": "27411bae12f73145467c848f35ffa9ad0bc0b7fb0d1553f6dfbe9ad48a13726b",
+    "archive": "https://www.heyon.dev/packages/hey_mysql/0.1.6/hey_mysql-0.1.6.zip",
+    "archive_sha256": "806b1313db4d816b965c3bae34ebb097b815962be3d4c393719c53e22b683a41",
+    "manifest_sha256": "9372beacea92ccd99fee6b38a3ae11a0da47f55d30edf3fdcdaeb26deafe8b31",
+    "content_sha256": "46362144f727c9f360b27f315705d61912b21bf26d890277f629815c6f928ba3"
+  }
+}
